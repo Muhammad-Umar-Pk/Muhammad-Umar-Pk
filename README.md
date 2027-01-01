@@ -18,16 +18,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=javascript,typescript,playwright,postman,git,github,jira,aws,githubactions&theme=dark" />
 </p>
-
----
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&bg_color=0D1117&hide_border=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&title_color=FFD700&text_color=FFFFFF&bg_color=0D1117&hide_border=true"/>
-</p>
-
 ---
 
 <h2 align="center">🔥 Contribution Streak</h2>
