@@ -1,92 +1,89 @@
 
-<h1 align="center">Hi 👋, I'm Muhammad Umar</h1>
+<h1 align="center">🛠️ Technical Skills</h1>
 
-<h3 align="center">ISTQB® Certified Software Quality Assurance Engineer</h3>
+<h3 align="left">💻 Languages & Automation</h3>
 
-<p align="center">
-  Software Testing | Playwright Automation | JavaScript | AI
+<p align="left">
+<img src="https://skillicons.dev/icons?i=javascript,typescript,playwright" />
 </p>
 
----
+<h3 align="left">🔧 Tools & Technologies</h3>
 
-## 🛠️ Skills & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=playwright,javascript,typescript,git,github,jira,postman" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,jira,postman" />
 </p>
 
-- **Testing:** Manual, Automation, Functional, Regression, Smoke, Sanity, E2E, API, UAT, Exploratory.
-- **Automation:** Playwright, JavaScript, TypeScript, OOP.
-- **Tools:** Postman, Jira, BrowserStack, ClickUp, Git & GitHub.
-- **Other:** Agile, SDLC, STLC, CI/CD, AI-powered Testing.
+<h3 align="left">📊 QA & Testing Expertise</h3>
 
----
+<p>
+<img src="https://img.shields.io/badge/Manual%20Testing-Experienced-success?style=flat-square"/>
+<img src="https://img.shields.io/badge/Automation%20Testing-Playwright-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/API%20Testing-Postman-orange?style=flat-square"/>
+<img src="https://img.shields.io/badge/Regression%20Testing-QA-purple?style=flat-square"/>
+</p>
 
-## 🏆 Certifications
+- Functional & Non-Functional Testing
+- Regression, Smoke & Sanity Testing
+- API & Integration Testing
+- End-to-End Testing
+- Exploratory & Usability Testing
+- Cross-Browser & Responsive Testing
+- UAT & System Testing
+- Payment Gateway Testing
+- Test Case Design & Bug Reporting
 
-- ISTQB® Certified Tester – Foundation Level
-- ISTQB® Certified Tester – Agile Tester
-- ISTQB® Certified Tester – Generative AI
-- Oracle Certified AI Foundations Associate
-- API Testing with Postman – 10Pearls
-- Performance Testing with JMeter – Coursera
+<h3 align="left">📈 Skill Progress</h3>
 
----
+<p align="left">
+JavaScript
+<img src="https://progress-bar.xyz/75/?title=JavaScript&width=350&color=yellow"/>
+Playwright
+<img src="https://progress-bar.xyz/80/?title=Playwright&width=350&color=green"/>
+API Testing
+<img src="https://progress-bar.xyz/85/?title=API%20Testing&width=350&color=blue"/>
+Manual Testing
+<img src="https://progress-bar.xyz/90/?title=Manual%20Testing&width=350&color=orange"/>
+TypeScript
+<img src="https://progress-bar.xyz/50/?title=TypeScript&width=350&color=blue"/>
+Git & GitHub
+<img src="https://progress-bar.xyz/75/?title=Git%20%26%20GitHub&width=350&color=purple"/>
+</p>
 
-## 🌱 Currently Learning
+<h3 align="left">🌱 Currently Learning</h3>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,typescript,githubactions" />
+</p>
 
 - Advanced Playwright Automation
-- TypeScript & JavaScript
+- TypeScript
 - AWS Cloud Computing
-- AI in Software Testing
-- CI/CD & API Automation
+- AI-Powered Testing
+- CI/CD Pipelines
 
 ---
 
-## 📊 GitHub Statistics
+<h1 align="center">📊 GitHub Analytics</h1>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&theme=tokyonight&hide_border=true"/>
 </p>
 
----
-
-## 🔥 GitHub Contribution Streak
+<h2 align="center">🔥 Contribution Streak</h2>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 </p>
 
----
-
-## 📈 Contribution Graph
+<h2 align="center">📈 Contribution Activity Graph</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true&point=FFFFFF"/>
 </p>
 
----
-
-## 🏆 GitHub Trophies
+<h2 align="center">🏆 GitHub Trophies</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="mailto:muhammadumar2695@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6"/>
 </p>
