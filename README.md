@@ -38,8 +38,3 @@
 
 ---
 
-<h2 align="center">📈 Contribution Graph</h2>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true"/>
-</p>
