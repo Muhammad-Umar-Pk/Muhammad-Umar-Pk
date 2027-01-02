@@ -16,7 +16,7 @@
 <h2 align="center">⚡ Technologies & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,playwright,postman,git,github,jira,aws,githubactions&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,postman,git,github,jira,aws,githubactions&theme=dark" />
 </p>
 ---
 
