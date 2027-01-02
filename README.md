@@ -23,8 +23,13 @@
 <h2 align="center">🔥 Contribution Streak</h2>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&background=0D1117&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&hide_border=true"/>
+  <img
+    width="75%"
+    src="https://streak-stats.demolab.com/?user=Muhammad-Umar-Pk&theme=dark&background=0D1117&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&sideLabels=FFFFFF&dates=9CA3AF&hide_border=true&locale=en&timezone=Asia%2FKarachi&cache_seconds=21600"
+    alt="Muhammad Umar's GitHub Contribution Streak"
+  />
 </p>
+
 
 ---
 
